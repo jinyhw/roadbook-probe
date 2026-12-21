@@ -1,0 +1,1 @@
+{"description":"Minimal connectivity probe (input + save + readback).","engines":{"node":">=18"},"name":"roadbook-probe","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
